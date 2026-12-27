@@ -1,0 +1,5 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+[build]
+  # `vuepress build docs` writes its output inside the docs source directory
+  publish = "docs/.vuepress/dist"
